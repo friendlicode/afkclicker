@@ -59,3 +59,4 @@ body:has(.result) #stage li{margin:22px 0;font-size:13pt}
 
 /* Avoid a competing smooth scroll while site.js aligns the legacy counter. */
 html:has(#counter:target){scroll-behavior:auto}
+html:has(#setup:target){scroll-behavior:auto}
