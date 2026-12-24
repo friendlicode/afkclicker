@@ -56,3 +56,6 @@ body:has(.result) #stage li{margin:22px 0;font-size:13pt}
  #stage label{padding:4px 0}
  .lab.result #stage li{margin:12px 0;break-inside:avoid}
 }
+
+/* Avoid a competing smooth scroll while site.js aligns the legacy counter. */
+html:has(#counter:target){scroll-behavior:auto}
