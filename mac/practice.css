@@ -1,0 +1,58 @@
+.lab{padding:30px clamp(18px,3vw,45px);background:radial-gradient(ellipse at 75% 5%,#f5f3ff,transparent 62%),linear-gradient(145deg,#e9e3ff,#dcd4ff);border-radius:28px;overflow-wrap:anywhere}
+.labtop,.privacyline{display:flex;justify-content:center;align-items:center;text-align:center;color:#443379}
+.labtop{gap:10px;font-weight:650;letter-spacing:-.03em;font-size:18px;margin-bottom:22px}
+.privacyline{font-size:14px;line-height:1.4;margin-top:22px}
+.board{background:#fff;box-shadow:0 20px 42px -20px #4a309c47,0 1px 4px #4a309c18;border-radius:20px;padding:10px}
+.track{background:radial-gradient(#dad3fa 1px,transparent 1.4px) center/14px 14px,#f6f4ff;border-radius:13px;padding:9px 0}
+.track svg{display:block;width:100%;max-width:350px;margin:auto}
+.mark circle{fill:white;stroke:#dbd2ff;stroke-width:2}
+.mark circle+circle{fill:#f1edff;stroke:none}
+.mark text{fill:#5935c9;text-anchor:middle;font:bold 17px system-ui}
+.mark.done circle{fill:#ded4ff;stroke:#c4b3ff}
+.mark.done circle+circle{fill:#6240d8;stroke:none}
+.mark.done text{fill:white}
+#pointer{transition:transform .26s ease-out;filter:drop-shadow(0 4px 3px #30236040)}
+#stage{padding:21px 17px 10px}
+#stage h2{font-size:clamp(26px,2.25vw,34px);margin:0 0 11px;line-height:1.13}
+#stage p,#stage li{font-size:16px;line-height:1.48;color:#524e61}
+#stage ol{padding-left:21px;margin:12px 0}
+#stage li{margin:7px 0}
+#stage li::marker{color:var(--purple);font-weight:700}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.actions button,.actions a{font-size:15px;font-weight:600;letter-spacing:-.012em;line-height:1.3;background:#f3f0ff;color:#5333b5;padding:12px;min-height:46px;border-radius:11px;flex:1 1 auto;text-align:center;text-decoration:none;display:grid;place-items:center}
+.actions button:hover,.actions a:hover{background:#e9e3ff}
+.actions .primary{background:#211b35;color:white;flex-basis:100%}
+.actions .primary:hover{background:#443379}
+#notice:not(:empty){padding:0 17px 14px;color:#49338c;font-size:15px}
+.lab.result .track{display:none}
+.guide{display:grid;grid-template-columns:1.4fr 1fr;align-items:center;gap:6%}
+.guide h3:not(:first-child){margin-top:26px}
+.guide figure{margin:0;padding:26px 0;background:#f3f0ff;border-radius:22px}
+.guide figcaption{text-align:center;padding:22px 12px 0;font-size:15px;color:#514572}
+@media(max-width:950px){#stage{padding:17px 9px 8px}.guide .product{width:88%}}
+@media(max-width:710px){
+.os.hero{padding-top:12px;gap:22px}.os .copy h1{margin:12px 0}.os .copy .req{margin-top:12px}.os .copy .cta{margin-top:13px}
+.os .copy .jump{margin-top:0}.lab{padding:18px 12px}.labtop{margin-bottom:15px}.privacyline{margin:15px 8px 0}
+.guide{grid-template-columns:1fr;gap:24px}.guide figure{max-width:410px;width:100%;justify-self:center}
+}
+@media(prefers-reduced-motion:reduce){#pointer,.cta{transition:none}}
+@media print{
+body:has(.result) :is(nav,footer,.skip,.crumb,.copy,.block,.actions,#notice,.track){display:none!important}
+body:has(.result) :is(.hero,.lab,.board,#stage){display:block;width:100%;padding:0;background:none;box-shadow:none}
+body:has(.result) .labtop{justify-content:start;margin:30px 0}
+body:has(.result) #stage li{margin:22px 0;font-size:13pt}
+}
+.copy .quick{margin:12px 0;font-size:16px;font-weight:600}
+#stage .planbrand,#stage .progress{font-size:14px;color:#584493;font-weight:600}
+#stage ol{list-style:none;padding:0}
+#stage li{margin:0;border-bottom:1px solid var(--border)}
+#stage label{display:flex;gap:10px;align-items:start;padding:11px 0;cursor:pointer}
+#stage input{accent-color:#5832c5;height:20px;width:20px;flex:none;margin:2px 0}
+#stage label span{min-width:0}
+#stage label:has(:checked){background:#f6f5ff}
+.os.hero:has(.result){align-items:start}
+@media print{
+ #stage .progress{display:none}
+ #stage label{padding:4px 0}
+ .lab.result #stage li{margin:12px 0;break-inside:avoid}
+}
