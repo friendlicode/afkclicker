@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Multiple Auto Clicker for Mac &amp; Windows · AFK Clicker</title><meta name="description" content="Plan a two-point click sequence. Swap targets, set a wait after each click and preview the exact order before you download AFK Clicker for Mac or Windows."><link rel="canonical" href="https://afkclicker.com/features/multiple-points/"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"name": "Multiple Auto Clicker for Mac & Windows \u00b7 AFK Clicker", "url": "https://afkclicker.com/features/multiple-points/", "description": "Plan a two-point click sequence. Swap targets, set a wait after each click and preview the exact order before you download AFK Clicker for Mac or Windows.", "@type": "WebPage"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "AFK Clicker", "item": "https://afkclicker.com/"}, {"@type": "ListItem", "position": 2, "name": "Multiple auto clicker", "item": "https://afkclicker.com/features/multiple-points/"}]}]}</script>
+<link rel="stylesheet" href="/style.css"><link rel="icon" href="/favicon.svg"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="Multiple Auto Clicker for Mac &amp; Windows · AFK Clicker"><meta property="og:description" content="Plan a two-point click sequence. Swap targets, set a wait after each click and preview the exact order before you download AFK Clicker for Mac or Windows.">
+<meta property="og:image" content="https://afkclicker.com/share.png"><meta property="og:image:alt" content="AFK Clicker with Auto Click settings on Mac"><meta property="og:type" content="website"><meta property="og:site_name" content="AFK Clicker"><meta property="og:url" content="https://afkclicker.com/features/multiple-points/"><meta name="twitter:card" content="summary_large_image">
+<script defer src="/site.js"></script><link rel="stylesheet" href="/features/multiple-points/studio.css"><script defer src="/features/multiple-points/studio.js"></script></head><body>
+<a class="skip" href="#main">Skip to content</a><nav class="wrap"><a class="brand" href="/"><img src="/favicon.svg" alt="" width="34" height="34">AFK Clicker</a><div><a href="/mac/">Mac</a><a href="/windows/">Windows</a><a href="/trust/">Trust</a><a class="get" href="#downloads">Download ↓</a></div></nav>
+<main id="main" class="wrap">
+<div class="crumb"><a href="/">AFK Clicker</a> / Multiple points</div>
+<header class="intro">
+<h1>Multiple <em>auto clicker</em></h1>
+<p>Plan two clicks in order for Mac or Windows. This simulation sends no mouse clicks.</p>
+</header>
+<noscript><p>Turn on JavaScript for the simulator. The <a href="#setup">desktop instructions</a> below work without it.</p></noscript>
+<section id="studio" aria-label="Two-point simulator" hidden>
+<div class="canvas">
+<div class="bar"><span id="phase">Ready</span><button id="move">Move window B</button></div>
+<div class="field" id="field" aria-hidden="true">
+<svg class="route" viewBox="0 0 500 200" preserveAspectRatio="none">
+<path id="line" d="M120 130 C180 5 320 195 380 70" />
+<path id="arrow" d="M241 87l16 13-16 13"/>
+</svg>
+<div class="spot a">A</div><div class="spot b">B</div><div class="ghost">?</div>
+<svg id="pointer" viewBox="0 0 50 58" aria-hidden="true"><path d="M5 4L16 49L25 36L37 54L46 48L34 30L49 27Z" fill="#221c3b" stroke="white" stroke-width="3" stroke-linejoin="round"/></svg>
+</div>
+<div class="strip"><div class="caption">Click times <span>seconds</span></div><div id="timeline"></div></div>
+</div>
+<div class="editor">
+<div class="heading"><h2>Sequence</h2><button id="resetPlan">Reset</button></div>
+<div id="rows">
+<label class="wait" id="rowA"><span class="letter a">A</span>Wait after A <span class="input"><input id="waitA" type="number" min="250" max="5000" step="1" value="750" inputmode="numeric" aria-label="Wait after A in milliseconds">ms</span></label>
+<label class="wait" id="rowB"><span class="letter b">B</span>Wait after B <span class="input"><input id="waitB" type="number" min="250" max="5000" step="1" value="1250" inputmode="numeric" aria-label="Wait after B in milliseconds">ms</span></label>
+</div>
+<div class="tools"><button id="swap"><span aria-hidden="true">⇅</span> Swap order</button><span>250–5,000 ms</span></div>
+<div class="cycles">Cycles <div role="group" aria-label="Full cycles"><button data-n="1" aria-pressed="false">1</button><button data-n="2" aria-pressed="true">2</button><button data-n="3" aria-pressed="false">3</button></div></div>
+<div class="runrow"><button id="run">▶ Run preview</button><button id="stop" hidden>Stop</button></div>
+</div>
+<div class="output"><div><strong id="total"></strong><p role="status" id="feedback"></p></div><div id="planLinks"><a href="#downloads">Get the app ↓</a><a href="#plan">View plan ↓</a><button id="print">Print plan</button></div></div>
+</section>
+<p class="tip" hidden id="tip"><strong>Try moving window B.</strong> This demo blocks an outdated position. On desktop, check both spots before Start. The app can accept a different window already under a point.</p>
+<section class="block" id="setup"><div class="eyebrow">Desktop setup</div><h2>Use two locations in AFK Clicker</h2>
+<div class="guide"><div>
+<article id="plan"><h3>Your two-point plan</h3><p>AFK Clicker · Preview 2 · Single left clicks</p><div id="steps"><p>Step 1 · Target A · Wait 0 s 750 ms<br>Step 2 · Target B · Wait 1 s 250 ms</p></div>
+<p id="timing">Four actions finish in about 2.75 seconds from the first click.</p><p>The last click ends the run. Its wait only matters if another click follows. Timing on your computer may vary.</p>
+<p id="planStatus"></p><p>Enter the steps manually. Set hours and minutes to zero.</p>
+<p class="paper">afkclicker.com/features/multiple-points/<br>Downloads at afkclicker.com/mac/ or afkclicker.com/windows/<br>Check the ZIP at afkclicker.com/trust/#zip</p></article>
+<ol class="instructions"><li><strong>Practice first.</strong> Choose your <a href="#downloads">desktop version</a>, <a target="_blank" rel="noopener" href="/trust/#zip">check the ZIP in a new tab</a> and follow the setup guide. In Auto Click, try Practice run. It simulates three actions, independent of this plan.</li>
+<li><strong>Pick two harmless targets.</strong> In Auto Click → Interval → Sequence, keep two steps. Use Remove step on the default third step. For each, choose Left, Single and Fixed position. Use Pick location for each target in order. Enter its wait under “Wait after this action”. Keep both targets visible outside AFK Clicker.</li>
+<li><strong>Set a stop.</strong> Choose Countdown for 3 seconds. Change Stop from Manually to After cycles and set Full cycles to <b id="limit">2</b>. Check both positions before Start. A different window already under a point may receive clicks. Allow Accessibility on Mac only if you trust the app.</li></ol>
+<div class="shortcut"><h3>Stop immediately</h3><p>Default on Mac <kbd>Control + Shift + Option + X</kbd><br>Windows <kbd>Ctrl + Shift + Alt + X</kbd></p><p>Check Settings for changes. You can also stop from the menu bar or tray. Avoid purchases, forms and destructive actions.</p></div>
+</div>
+<figure><img src="/sequence.png" width="456" height="680" loading="lazy" alt="Mac Sequence editor showing Step 1 and its wait fields."><figcaption>The Mac editor with example values. Choose Fixed position for both steps.</figcaption></figure></div></section>
+<section id="downloads" class="block"><h2>Get AFK Clicker</h2><p>Keep this plan open. After the three-click setup test, return here to enter your two fixed positions, waits and cycle limit.</p>
+<p class="fine">Free preview · No account required · Setup guides open in a new tab</p><div class="two"><article><h3>Mac</h3><p>macOS 13 or later · Apple silicon or Intel<br>Developer ID signed and notarized.</p><a class="cta" target="_blank" rel="noopener" href="/mac/">Mac download &amp; setup ↗</a></article>
+<article><h3>Windows</h3><p>Windows 11 or Windows 10 22H2 · x64 · WebView2. Unsigned preview. No verified publisher. Client testing is pending. If blocked, keep protections on and wait for a signed build.</p><a class="cta" target="_blank" rel="noopener" href="/windows/">Windows download &amp; setup ↗</a></article></div><p class="handoff">On your desktop, open afkclicker.com/features/multiple-points/ and enter the waits from your printed plan.</p></section>
+<section class="block"><h2>About multiple points</h2>
+<details><summary>Can both points click at the same time?</summary><p>No. A sequence visits each location in order. A cycle ends once every step has run. For more locations, choose Add step in the desktop app.</p></details>
+<details><summary>What if I move a window?</summary><p>Stop first. Reselect both positions if the window or display layout moves. AFK Clicker can stop if the window under a saved point changes, but content within the same window can still move. It does not follow images.</p></details>
+<details><summary>Can I save the sequence?</summary><p>Print the plan or save it as a PDF here. Recreate it in the app and use Presets to save it for next time. Check your positions again before running a saved preset.</p></details></section>
+</main>
+<footer class="wrap"><span>© 2026 AFK Clicker</span><a href="/mac/">Mac</a><a href="/windows/">Windows</a><a href="/trust/">Trust</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy</a><a href="https://github.com/friendlicode/taplark/releases">Releases</a></footer></body></html>

@@ -1,0 +1,87 @@
+[hidden]{display:none!important}
+.intro{padding:18px 0 30px}
+.intro h1{margin:0 0 14px;font-size:clamp(45px,5.4vw,72px);letter-spacing:-.055em}
+.intro p{font-size:19px;line-height:1.45;max-width:790px}
+#studio{display:grid;grid-template-columns:minmax(0,1.58fr) minmax(326px,1fr);border-radius:24px;border:1px solid #dbd7ea;box-shadow:0 16px 40px -25px #36207c44;background:white;overflow:hidden}
+.canvas{position:relative;isolation:isolate;display:flex;flex-direction:column;background:radial-gradient(ellipse at 85% 10%,#dff6f4,transparent 48%),linear-gradient(135deg,#f5f1ff,#e6e0ff);padding:22px 26px;gap:10px}
+.canvas:before{content:"";position:absolute;inset:0;background:radial-gradient(#6b5c9e32 1px,transparent 1.2px) center /16px 16px;z-index:-1}
+.bar,.heading,.cycles,.tools,.runrow,.wait,.output,#planLinks,.cycles div,.input{display:flex;justify-content:space-between;align-items:center;gap:10px}
+button,#planLinks a{font-weight:600;min-height:44px;line-height:1.25;font-size:15px;border-radius:10px;padding:9px 13px;color:#5333b5}
+button:hover,#planLinks a:hover{background:#f0ecff}
+button:disabled{cursor:default;opacity:.6}
+.bar button{background:#fff;border:1px solid #d7d2e6;font-size:14px;box-shadow:0 3px 9px #3923680e}
+.bar button:hover{border-color:#7657de}
+#phase{font-size:14px;font-weight:bold;color:#3b325b;display:flex;align-items:center;gap:9px}
+#phase:before{content:"";width:9px;height:9px;background:#6540df;border-radius:50%;box-shadow:0 0 0 4px #dcd4ff}
+.field{position:relative;min-height:184px;flex:1;width:100%;--ax:24%;--ay:65%;--bx:76%;--by:35%}
+.route{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:#7653db;stroke-width:3px;stroke-linecap:round;stroke-linejoin:round}
+#line{stroke-dasharray:5 9}
+.reversed #arrow{transform:rotate(180deg);transform-origin:50% 50%}
+.spot,.ghost,#pointer{position:absolute;left:var(--ax);top:var(--ay)}
+.spot,.ghost{display:grid;place-items:center;width:clamp(62px,6.6vw,86px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;font-size:32px;font-weight:700;color:white;border:5px solid white;box-shadow:0 7px 14px #3c245431,0 0 0 10px var(--halo),0 0 0 22px var(--wash)}
+.a{background:#6036d6;--halo:#6f42e42e;--wash:#6f42e414}
+.b{background:#087672;--halo:#00968528;--wash:#00968514}
+.spot.b,.ghost,#pointer.atB{top:var(--by);left:var(--bx)}
+.spot.hit{outline:3px solid white;outline-offset:7px}
+#pointer{width:43px;filter:drop-shadow(0 5px 3px #19133933);transform:translate(21%,14%);transition:top .19s ease-out,left .19s ease-out}
+.ghost{display:none;color:#922908;background:#fff3dc;border:3px dashed #a04b00;box-shadow:none}
+.moved .ghost{display:grid}.moved .spot.b,.shift .spot.b{top:72%}
+.moved .route{stroke:#9a4a17}.moved #pointer{display:none}
+.shift .field{--by:72%}.shift .spot.a{top:65%}
+.strip{background:#ffffffed;border-radius:14px;padding:12px 16px;box-shadow:0 4px 12px #211b350b}
+.caption{color:#5c5572;font-size:13px;font-weight:650}
+.caption span{float:right;font-weight:400}
+#timeline{display:flex;position:relative;justify-content:space-between;gap:2px;isolation:isolate;font-size:13px;line-height:1.35;font-variant-numeric:tabular-nums}
+#timeline:before{content:"";position:absolute;height:2px;left:16px;right:16px;top:22px;background:#dcd7ec;z-index:-1}
+#timeline>span{display:grid;justify-items:center;min-width:33px}
+#timeline b,.letter{display:grid;place-items:center;width:30px;height:30px;border-radius:10px;color:white;margin:8px 0 5px;font-size:14px}
+#timeline .lit b{outline:3px solid #241947;outline-offset:2px}
+.editor{padding:24px 30px 26px}
+.heading h2{font-size:28px;margin:0}
+.heading button{color:#605975;margin-right:-9px}
+.wait{margin-top:12px;border:1px solid #e1dfea;border-radius:13px;padding:9px 12px;font-size:16px;font-weight:600}
+.letter{margin:0}
+.input{margin-left:auto;color:#635c74;font-weight:400;font-size:14px;gap:6px}
+.input input{width:84px;min-height:44px;text-align:center;padding:5px;border:1px solid #c7c3d9;border-radius:8px;font:600 16px system-ui;color:#211b35}
+.input input[aria-invalid=true]{border:2px solid #a12b10}
+.tools{margin:4px 0 8px;font-size:14px;color:#635c74}
+.tools button{padding-left:5px}.tools button span{font-size:19px}
+.cycles{font-weight:600;font-size:16px}
+.cycles div{background:#f4f2fa;border-radius:12px;gap:3px;padding:3px}
+.cycles button{min-width:48px;color:#3c3555}
+.cycles button[aria-pressed=true]{background:#211b35;color:#fff}
+.runrow{margin-top:20px}
+#run{background:var(--purple);color:white;flex:1;font-size:17px;min-height:52px}
+#run:hover{background:#4f2bc3}
+#stop,#print{background:#f1edff}
+.output{grid-column:1/-1;padding:20px 28px;border-top:1px solid var(--border);gap:18px}
+.output strong{font-size:20px;letter-spacing:-.03em}
+.output p,#plan p,.instructions{font-size:16px}
+.output p{max-width:710px}
+#planLinks{flex-shrink:0}#planLinks a{display:flex;align-items:center}
+#feedback.problem,#planStatus{color:#943315;font-weight:600}
+.tip{font-size:15px;margin:20px 0 46px}
+.guide{display:grid;grid-template-columns:1.4fr 1fr;align-items:center;gap:7%}
+.guide figure{margin:0;border-radius:20px;background:#f3f0ff;padding:25px 0}
+.guide img{display:block;width:min(85%,345px);height:auto;border-radius:15px;box-shadow:0 8px 20px #44298920;margin:auto}
+figcaption{font-size:15px;text-align:center;color:#51486d;padding:20px 22px 0}
+#plan{padding:24px;border:1px solid #d7cdf9;border-radius:16px;background:#f8f7ff}
+#plan h3{margin:0 0 6px}#steps{margin:14px 0;color:#372281;font-weight:600}
+.instructions{padding-left:22px}.instructions li{margin:15px 0}
+.shortcut{margin-top:24px}.shortcut p{font-size:15px}
+#downloads h2{margin-bottom:12px}#downloads .two{margin-top:22px}
+@media(max-width:950px){.editor{padding:17px}.canvas{padding:16px}.wait{gap:6px;padding:8px;font-size:15px}.input input{width:72px}.output{padding:18px}.intro p{font-size:17px}}
+@media(max-width:790px){#studio,.guide{grid-template-columns:1fr;gap:0}.guide figure{margin-top:24px}.output{align-items:start;flex-direction:column;gap:7px}.intro{padding:10px 0 21px}.intro h1{font-size:clamp(36px,8.5vw,54px)}.field{min-height:155px}.spot,.ghost{width:56px;font-size:23px}.spot.b,.ghost{width:56px}#pointer{width:32px}.canvas{gap:3px}.strip{padding:10px}.heading h2{font-size:24px}.editor{padding:12px 16px 16px}.wait{margin-top:7px}.runrow{margin-top:12px}.tip{margin-bottom:28px}.output strong{font-size:18px}}
+@media(max-width:430px){#studio{border-radius:18px}.wrap{width:92%}.canvas{padding:12px}.bar button{font-size:13px;padding:8px}.tools{font-size:13px}.wait{padding:6px}.letter{width:24px;height:28px}.input input{width:68px}.intro p{font-size:16px}.field{min-height:138px}.spot,.ghost{box-shadow:0 0 0 6px var(--halo),0 0 0 13px var(--wash)}.strip{padding:8px}.caption,#timeline{font-size:12px}#timeline b{width:25px;height:25px;margin:6px 0 4px}#timeline:before{top:18px}.output{padding:15px}#planLinks{gap:4px}#planLinks>*{padding:8px!important}.editor{padding:10px 12px 14px}.bar{gap:4px}.bar button{max-width:55%}.bar #phase{margin-left:4px}.input{gap:4px}}
+@media(prefers-reduced-motion:reduce){#pointer{transition:none}}
+@media print{nav,footer,.intro,.crumb,#studio,.tip,figure,#downloads,main section:last-child,.skip{display:none!important}#setup,.guide,main.wrap{display:block;width:100%;padding:0;border:none}#setup h2{font-size:24px;margin:10px 0}#plan{padding:12px}#plan p,.instructions,.shortcut p,.shortcut kbd,#steps{font-size:11pt;line-height:1.3}.instructions li{margin:9px 0}.shortcut{margin-top:12px}}
+.shift.moved .spot.b{top:35%}
+.paper{display:none}
+#planLinks{flex-wrap:wrap}
+#downloads .fine{margin-top:8px}
+@media(max-width:970px){.output{align-items:start;flex-direction:column;gap:6px}}
+@media(max-width:790px){.editor .runrow{margin:0 0 8px}.runrow button{scroll-margin-bottom:15px}.ghost{width:40px;font-size:22px}.bar button{max-width:none}}
+@media(max-width:430px){#planLinks{gap:2px}#planLinks>*{font-size:14px;padding:8px 5px!important}.intro h1{font-size:clamp(32px,9.5vw,39px)}}
+@media print{.paper{display:block;font-size:10pt!important}#plan p+p{margin-top:7px}.instructions li{margin:6px 0}.shortcut p+p{margin-top:5px}#planStatus:empty{display:none}}
+/* Keep keyboard focus, browser scroll restoration and the active timeline together. */
+html{scroll-behavior:auto}
