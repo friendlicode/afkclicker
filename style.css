@@ -20,3 +20,41 @@
 .preview-note{max-width:670px;margin:-10px 0 24px}
 @media(max-width:710px){.copy h1{font-size:clamp(38px,12.5vw,74px)}.copy .eyebrow{font-size:clamp(10px,2.95vw,13px)}.brand+a{font-size:14px}}
 @media(max-width:375px){.brand{font-size:19px;gap:6px}.brand img{width:29px;height:29px}.brand+a{font-size:13px}}
+
+/* Shared acquisition pages */
+html{scroll-padding-top:24px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:4px;background:white;z-index:3}
+:focus-visible{outline:3px solid #5733bf!important;outline-offset:3px}
+nav.wrap div a{display:block;padding:10px 0}
+nav.wrap a.get{color:var(--purple);border-radius:10px;padding:9px 15px;background:#f2eeff}
+.crumb,.source,.copy .source{font-size:14px;color:#5b5969}
+.crumb{padding:6px 0 12px}.privacy .crumb{width:auto}
+.privacy h2{font-size:24px;margin:32px 0 10px}
+small,.fine{color:#605e6c}.copy .req{font-weight:600;font-size:17px;color:#282338;margin-top:22px}
+.copy .safety{font-size:16px;margin-top:6px}.copy .cta{margin:22px 0 8px}
+.source{margin:10px 0}.jump{display:inline-block;font-size:15px;margin-top:13px;font-weight:600}
+.os .visual{padding-bottom:42px}.os .copy h1{font-size:clamp(39px,5.65vw,76px)}
+.shortcut{margin-top:44px;border-left:4px solid var(--purple);padding:8px 20px}.shortcut h3{margin:0 0 10px}kbd{font-size:16px;color:#512bbc;font-weight:bold}
+#counter{width:140px;height:60px;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden}
+#reset,.tabs button{min-height:44px}
+.demo:not([hidden]){display:flex;align-items:center;gap:14px;margin:24px 0 0;flex-wrap:wrap}
+.demo button{border:1px solid #d3c7fc;padding:10px 14px;min-width:126px;border-radius:10px;color:#5632c7;font-size:15px;font-weight:600;background:#f8f6ff}
+.beats{display:flex;gap:6px}.beats i{width:12px;height:12px;background:#e1daff;border-radius:50%}.beats .hit{background:var(--purple)}
+.demo span{font-size:14px;color:#605d70}
+.verify{padding:36px}.sheet{padding:30px;background:white;border-radius:18px;box-shadow:0 12px 28px #351b7d14}
+.sheet h2{font-size:clamp(28px,3vw,41px);margin:14px 0}.sheet p{font-size:16px}.sheet label{display:block;margin:22px 0 6px;font-weight:600}
+.sheet input{width:100%;padding:12px;border:1px dashed #9379ee;border-radius:12px;font:inherit;font-size:14px}
+.sheet input::file-selector-button{border:0;padding:11px;background:var(--purple);color:#fff;border-radius:8px;cursor:pointer}
+#result{margin-top:14px;background:#f6f3ff;color:#40279d;padding:12px;border-radius:12px;font-weight:600}
+#checksums code{overflow-wrap:anywhere;display:block;font-size:14px;padding:10px 0}#checksums .two{margin-bottom:28px}
+.hero>*,.two>*,.three>*{min-width:0}.two,.three{overflow-wrap:anywhere}footer{flex-wrap:wrap}
+@media(max-width:900px){.verify{padding:18px}.sheet{padding:18px}.copy h1{font-size:5.9vw}.os .copy h1{font-size:5.2vw}nav div{gap:18px}}
+@media(max-width:710px){nav.wrap{height:auto;align-items:flex-start;flex-direction:column;padding:16px 0 0;gap:6px}nav.wrap div{justify-content:space-between;width:100%;gap:5px;font-size:14px}nav.wrap a.get{padding:8px}.hero{padding:30px 0 40px;gap:30px}.copy h1,.os .copy h1{font-size:clamp(38px,11.5vw,66px)}.demo:not([hidden]){gap:10px}.crumb{padding-top:18px}.demo span{font-size:13px}.test{padding:20px}.tabs button{font-size:12px}.os .visual{padding-bottom:28px}.copy p{font-size:17px}#availability{margin-top:24px;flex-direction:row;gap:15px;font-size:14px}#availability .cta{font-size:15px;gap:10px;padding:12px}#availability a:not(.cta){padding:11px 0;font-size:14px}.copy .eyebrow{letter-spacing:.07em}}
+@media(max-width:365px){.demo span{flex-basis:100%}.test #counter{width:122px}.verify{padding:12px}.sheet{padding:16px}.tabs button{font-size:11px}.brand{font-size:20px}}
+
+.tabs[hidden]{display:none}.demo span{font-size:13px}.demo{min-height:46px}#counter:disabled,#reset:disabled{display:none}
+.copy p.verify-link,.verify-link,.copy p.handoff,.handoff{font-size:14px;margin:6px 0}.handoff{display:none}#next-step:not([hidden]){display:inline-block;margin-top:12px}#checksums .two{margin-bottom:36px}@media(max-width:710px){.handoff{display:block}}
+#counter{scroll-margin-top:min(185px,55vh)}
+@media(max-width:850px){#counter{scroll-margin-top:min(535px,76vh)}}
+@media(max-width:1050px){.demo span{flex-basis:100%}.demo:not([hidden]){row-gap:6px}}
+.js-enabled .fallback{display:none}
