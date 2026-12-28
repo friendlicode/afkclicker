@@ -1,0 +1,82 @@
+html{scroll-behavior:auto}
+[hidden],#sheet{display:none!important}
+header h1{font-size:clamp(43px,5vw,72px);margin:15px 0}
+header p{max-width:800px;font-size:clamp(17px,1.45vw,20px);line-height:1.45}
+#stop{padding:15px 20px;margin:23px auto;border-left:4px solid #6540df;background:#f5f3ff;font-size:16px;border-radius:0 12px 12px 0}
+#lab,.platforms{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#lab{padding:16px;border-radius:26px;background:#f0ecff}
+#lab>div{min-width:0;background:white;border-radius:17px;padding:clamp(18px,2vw,30px)}
+#lab h2,#platform h2{font-size:clamp(28px,2.5vw,36px);margin:0}
+#lab p{font-size:16px;line-height:1.45}
+#lab label{font-size:15px;display:block;margin:16px 0 4px;font-weight:600}
+#lab button,#lab select,#lab a{font:600 16px/1.35 -apple-system,BlinkMacSystemFont,Arial,sans-serif;min-height:46px;padding:9px 13px;border-radius:11px;color:#5734c5}
+#lab select,.answer{display:block;width:100%;border:1px solid #8c84a6;background:white;text-align:left;cursor:pointer}
+#lab select{color:#271e45}
+#lab .solid,#lab #printPlan{background:var(--purple);color:white}
+#lab button:hover:not(:disabled){text-decoration:underline;text-underline-offset:4px}
+#lab button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #5930da;outline-offset:3px}
+.stage{margin:16px 0 10px;background:#251d41;color:white;border-radius:16px;padding:16px}
+.rail,.bar{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.rail{font-size:14px;color:#e4dcff;font-weight:600}
+#scene{position:relative;height:138px;display:grid;place-items:center;background:radial-gradient(#79719177 1px,transparent 1px) 0 0/14px 14px}
+.frame{width:66%;height:98px;background:white;border-radius:10px;box-shadow:0 8px 18px #130d2c44}
+.rim{background:#e7dfff;display:flex;gap:5px;border-radius:10px 10px 0 0;padding:8px}
+.rim i{width:6px;height:6px;border-radius:100%;background:#735db4}
+#sample{background:#6743d9;color:white;margin:15px auto;border-radius:9px;width:fit-content;padding:6px 13px;font-size:15px;font-weight:600}
+.pointer{position:absolute;top:52%;left:53%}
+#badge{position:absolute;right:0;bottom:3px;background:#abf4df;color:#173c37;border-radius:8px;font-size:14px;font-weight:600;padding:2px 9px}
+#scene:not([class=""]) #badge{background:#ffe2b7;color:#613a0d}
+.window .frame{visibility:hidden}
+.screen .frame{transform:translateX(-18%) scale(.7)}
+.screen .pointer{left:76%}
+.corner .pointer{left:0;top:0}
+.held .pointer,.blocked .pointer{box-shadow:0 0 0 6px #f9ad61;border-radius:50%}
+.practice .pointer{display:none}
+.practice #sample,.blocked #sample{background:#665f7a}
+#lab #story{color:white;min-height:47px;margin-top:6px}
+#note,#message,#feedback:not(:empty),#trial{margin-top:12px}
+#message,#feedback:not(:empty),#trial{padding:14px;border-radius:12px;background:#f5f2ff;color:#453471}
+#feedback:not(:empty){background:#fff2e2;color:#81390b}
+#lab .answer{margin-top:10px}
+#lab a{display:flex;align-items:center;padding-left:0}
+#lab #rehearse{padding-left:0}
+#count{display:block;font-size:15px}
+#platform,.privacy{max-width:800px;margin:48px auto 0}
+#platform>p{margin-top:15px}
+.platforms>div{padding:18px;border-radius:14px;background:#f5f2ff;margin-top:16px}
+.platforms a{font-weight:600}
+.privacy{padding:0 0 64px}
+#advice,#coach,#case,#stop,#test-three{scroll-margin-top:14px}
+@media(max-width:940px){
+ #lab,.platforms{grid-template-columns:1fr}
+ #lab{max-width:600px;margin:auto}
+}
+@media(max-width:520px){
+ #lab{margin:0 -9px;padding:7px;gap:8px;border-radius:20px}
+ #lab>div{padding:16px 12px}
+ #lab button,#lab select{padding:7px 6px}
+ #lab #forward{font-size:15px}
+ #stop,.stage{padding:12px}
+ #lab #story{min-height:69px}
+ #lab .bar h2{font-size:26px}
+}
+@media print{
+ nav,footer,.skip,#lab,#platform{display:none!important}
+ .planOnly main>:not(#sheet){display:none!important}
+ .planOnly #sheet{display:block!important;font-size:15px}
+ #sheet h2{font-size:26px}
+ #sheet h3{font-size:19px}
+ #sheet p{color:black}
+}
+main>.crumb{width:100%}
+#clue{padding:18px 20px;border-radius:14px;background:#f6f3ff;margin:24px 0}
+#clue h3{margin:0 0 8px}
+#clue a{padding-left:0;margin-top:12px}
+#guide ol{padding-left:23px}
+#guide li{margin:8px 0}
+#lab #setupLink{padding-left:0}
+#lab #startOver{margin-left:auto}
+#lab #advice{margin-bottom:4px}
+#lab #again{font-size:15px}
+#lab #feedback{scroll-margin:15px}

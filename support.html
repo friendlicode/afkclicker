@@ -1,27 +1,81 @@
 <!doctype html><html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AFK Clicker support · Shortcuts, permissions and safe testing</title><meta name="description" content="Test AFK Clicker safely, check Mac click permissions, fix shortcut conflicts and get help with saved click positions on macOS and Windows.">
-<link rel="canonical" href="https://afkclicker.com/support.html"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "AFK Clicker support \u00b7 Shortcuts, permissions and safe testing", "url": "https://afkclicker.com/support.html", "description": "Test AFK Clicker safely, check Mac click permissions, fix shortcut conflicts and get help with saved click positions on macOS and Windows."}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "name": "AFK Clicker", "position": 1, "item": "https://afkclicker.com/"}, {"@type": "ListItem", "name": "Support", "position": 2, "item": "https://afkclicker.com/support.html"}]}]}</script>
+<title>Auto Clicker Not Working? Six Checks · AFK Clicker Support</title><meta name="description" content="See why AFK Clicker stopped on Mac or Windows. Try six interactive examples, check your stop shortcut and print a step-by-step recovery plan.">
+<link rel="canonical" href="https://afkclicker.com/support.html"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "Auto Clicker Not Working? Six Checks \u00b7 AFK Clicker Support", "url": "https://afkclicker.com/support.html", "description": "See why AFK Clicker stopped on Mac or Windows. Try six interactive examples, check your stop shortcut and print a step-by-step recovery plan."}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "name": "AFK Clicker", "position": 1, "item": "https://afkclicker.com/"}, {"@type": "ListItem", "name": "Support", "position": 2, "item": "https://afkclicker.com/support.html"}]}]}</script>
 <link rel="stylesheet" href="/style.css"><link rel="icon" href="/favicon.svg"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta property="og:title" content="AFK Clicker support · Shortcuts, permissions and safe testing"><meta property="og:description" content="Test AFK Clicker safely, check Mac click permissions, fix shortcut conflicts and get help with saved click positions on macOS and Windows.">
+<meta property="og:title" content="Auto Clicker Not Working? Six Checks · AFK Clicker Support"><meta property="og:description" content="See why AFK Clicker stopped on Mac or Windows. Try six interactive examples, check your stop shortcut and print a step-by-step recovery plan.">
 <meta property="og:image" content="https://afkclicker.com/share.png"><meta property="og:image:alt" content="AFK Clicker with Auto Click settings on Mac"><meta property="og:type" content="website"><meta property="og:site_name" content="AFK Clicker"><meta property="og:url" content="https://afkclicker.com/support.html"><meta name="twitter:card" content="summary_large_image">
-<script defer src="/site.js"></script></head><body>
-<a class="skip" href="#main">Skip to content</a><nav class="wrap"><a class="brand" href="/"><img src="/favicon.svg" alt="" width="34" height="34">AFK Clicker</a><div><a href="/mac/">Mac</a><a href="/windows/">Windows</a><a href="/trust/">Trust</a><a class="get" href="/#downloads">Download ↓</a></div></nav>
-<main id="main" class="wrap privacy"><div class="wrap crumb"><a href="/">AFK Clicker</a> / Support</div>
-<h1>Get help</h1>
+<script defer src="/site.js"></script><link rel="stylesheet" href="/recovery.css"><script defer src="/recovery.js"></script></head><body>
+<a class="skip" href="#main">Skip to content</a><nav class="wrap"><a class="brand" href="/"><img src="/favicon.svg" alt="" width="34" height="34">AFK Clicker</a><div><a href="/mac/">Mac</a><a href="/windows/">Windows</a><a href="/trust/">Trust</a><a class="get" href="#stop">Stop help ↓</a></div></nav>
+<main id="main" class="wrap"><div class="wrap crumb"><a href="/">AFK Clicker</a> / Support</div>
+<header><h1>Auto clicker <em>not working?</em></h1>
+<p>Choose the closest symptom to see why AFK Clicker might stop on Mac or Windows. These examples never inspect your screen or send clicks. <a href="#guide">Read the quick checks ↓</a></p></header>
+<aside id="stop"><strong>Still running? Stop first.</strong> Use the menu bar or system tray. Emergency stop defaults to <b>Control + Shift + Option + X</b> on Mac and <b>Ctrl + Shift + Alt + X</b> on Windows. If you changed it, use your current shortcut.</aside>
+<noscript><p>Interactive examples require JavaScript. Use the <a href="#guide">written troubleshooting steps</a> below.</p></noscript>
+<section id="lab" hidden aria-label="Troubleshooting simulator">
+<div id="selectors">
+<h2>What happened?</h2>
+<label for="case">Choose a symptom</label><select id="case">
+<option>My target window closed</option><option>I changed monitors</option><option>I reached a screen corner</option><option>My mouse button was down</option><option>Practice sent no clicks</option><option>An app blocks clicks</option>
+</select>
+<div class="stage">
+<div class="rail"><span>Example session</span><span id="step"></span></div>
+<div id="scene" aria-hidden="true">
+<div class="frame"><div class="rim"><i></i><i></i><i></i></div><div id="sample">Test button</div></div>
+<div class="pointer"><svg width="28" height="34" viewBox="0 0 28 34"><path d="M3 2 L24 21 L15 21 L20 30 L14 32 L10 23 L3 29Z" stroke="white" stroke-width="2" stroke-linejoin="round" fill="#26203e"/></svg></div>
+<div id="badge"></div>
+</div>
+<p id="story"></p>
+</div>
+<div class="bar"><button id="backStep">Back</button><button class="solid" id="forward">Next step →</button></div>
+</div>
+<div id="coach" tabindex="-1">
+<div class="bar"><h2 id="advice" tabindex="-1">What to do</h2></div>
+<p id="note" role="status"></p>
+<div id="clue"><h3>What to check</h3><p id="explain"></p><a href="#guide">See all six checks ↓</a></div>
+<div id="answers" hidden>
+<p id="message"></p><h3>Choose a response</h3>
+<button class="answer" id="one"></button><button class="answer" id="two"></button>
+<p id="feedback" role="status"></p></div>
+<div id="plan" hidden><h3 id="result"></h3><p id="why"></p>
+<div id="trial"><p>Rehearse a three-action limit here. No real clicks are sent.</p>
+<button id="rehearse">Start rehearsal</button><span id="count" role="status"></span></div>
+<a id="setupLink" href="#platform">Find your desktop setup ↓</a><a id="goTest" href="#test-three">Try the desktop counter test ↓</a>
+<a id="help" href="#contact">Contact support ↓</a>
+<button id="printPlan">Print my plan</button></div>
+<div class="bar"><button id="again" hidden>Replay this example</button><button id="startOver">Reset</button></div>
+</div>
+</section>
+<div id="sheet" aria-hidden="true"></div>
+<section id="platform"><h2>Need the desktop app?</h2>
+<p>Already installed? <a href="#guide">Skip to the checks</a>. The free Preview 2 setup guides open in a new tab. <a href="/trust/#zip" target="_blank" rel="noopener">Verify your ZIP (new tab)</a> before opening it.</p>
+<div class="platforms"><div><a href="/mac/" target="_blank" rel="noopener">Mac setup and ZIP ↗</a><p>macOS 13+ · Signed and notarized. Real clicks need Accessibility access.</p></div>
+<div><a href="/windows/" target="_blank" rel="noopener">Windows setup and ZIP ↗</a><p>Windows x64 · Unsigned. Extract the entire ZIP. Keep protections on and stop if blocked.</p></div></div>
+</section>
+<div class="privacy" id="guide"><h2>Nothing happens when I start</h2>
+<p>Check that you chose Auto Click. Keep Awake sends no clicks. Check whether a countdown is still running. If a shortcut does nothing, check its current letter under Settings. If an app blocks automation, stop there.</p>
+<h2>Six quick checks</h2>
+<ol>
+<li><strong>Window closed.</strong> Stop and check the window at every fixed point. Current cursor can follow the pointer into a different window.</li>
+<li><strong>Display changed.</strong> Pick saved locations again after changing monitors.</li>
+<li><strong>Corner reached.</strong> Leave corner stop enabled. Review your target away from the edge.</li>
+<li><strong>Button held.</strong> Release mouse buttons and modifier keys. Check for stuck controls.</li>
+<li><strong>Practice finished.</strong> The real counter stays at zero during simulation.</li>
+<li><strong>Target restricted.</strong> Stop. Respect the app’s rules and keep protections enabled.</li>
+</ol>
+
 <p>Taplark is now AFK Clicker. If your version still shows Taplark, use that name in System Settings. Quit the older app before opening the new one.</p>
-<h2>Stop a session</h2>
-<p>Press Control + Shift + Option + X on Mac or Ctrl + Shift + Alt + X on Windows. If you changed the emergency shortcut, use the one shown in the app. You can also stop from the menu bar or system tray.</p>
-<h2>Try three clicks safely</h2>
-<p>Select <strong>Practice run</strong> to simulate three actions. To check real clicks, open the <a href="/#counter">test counter</a> and reset it to zero. Choose a single left click every second at the current pointer. Set Start to Countdown for 3 seconds. Change Stop from Manually to <strong>After actions</strong> and enter 3. Start, then move the pointer over the counter during the countdown. The counter should reach 3.</p>
+<div id="permitted"><h2 id="test-three">Try three clicks safely</h2>
+<p>Select <strong>Practice run</strong> to simulate three actions. To check real clicks, open the <a target="_blank" rel="noopener" href="/#counter">test counter (new tab)</a> and reset it to zero. Choose a single left click every second with the location set to <strong>Current cursor</strong>. Set Start to Countdown for 3 seconds. Change Stop from Manually to <strong>After actions</strong> and enter 3. Start, then move the pointer over the counter during the countdown. Keep it there until the session ends. Stop before moving away. The counter should reach 3.</p>
 <h2>Allow clicks on a Mac</h2>
 <p>In Auto Click, select Enable Auto Click and then Open Settings. Follow the macOS prompt for AFK Clicker in System Settings → Privacy &amp; Security → Accessibility. Return to AFK Clicker. If the button still says Enable Auto Click, quit and reopen the app. Then run the short test. You can revoke access in the same place. Keep Awake and Practice run work without click access.</p>
-<h2>Why did clicking stop?</h2>
-<p>Check the target window and move away from screen corners. Release any modifier keys and mouse buttons. If a monitor changed, pick your saved points again. AFK Clicker stops when a target window is lost, but a button can change inside a window. Test with a low action limit first.</p>
+</div><h2>Why did clicking stop?</h2>
+<p>Check the target window and move away from screen corners. Release any modifier keys and mouse buttons. If a monitor changed, pick your saved points again. With a <strong>Fixed position</strong>, AFK Clicker checks the window at that point before each real click group. A different window stops the run. A button can still change inside the same window.</p>
+<p><strong>Current cursor</strong> follows the pointer. Moving to another window can send clicks there. Stop before switching windows, and use a low action limit on a harmless target.</p>
 <p>If a shortcut conflicts, open Settings in AFK Clicker and choose a different letter. Some apps and protected system windows refuse automated input. Respect their restrictions.</p>
-<h2>Contact support</h2>
+<h2 id="contact">Contact support</h2>
 <p>Email <a href="mailto:matt@tryfriendli.com">matt@tryfriendli.com</a> for help with AFK Clicker, to share feedback or to suggest a feature.</p>
 <p><a href="https://github.com/friendlicode/taplark/issues">Ask a question or report a problem</a> on our public GitHub tracker. Include your operating system, app version and steps to reproduce. Leave out personal information, private screenshots, passwords and signing details.</p>
 <p><a href="/privacy.html">Privacy and local data</a> · <a href="/#downloads">Available downloads</a></p>
-</main>
+</div></main>
 <footer class="wrap"><span>© 2026 AFK Clicker</span><a href="/mac/">Mac</a><a href="/windows/">Windows</a><a href="/trust/">Trust</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy</a><a href="https://github.com/friendlicode/taplark/releases">Releases</a></footer></body></html>
