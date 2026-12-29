@@ -5,7 +5,7 @@
   system: ['Which Windows PC?', 'Open Settings → System → About. Check Windows specifications and System type. Look for a 64-bit OS and an x64-based processor.', [
    ['Windows 11 · x64','policy'],['Windows 10 22H2 · x64','policy'],['Arm, 32-bit or another version','other'],['I’m not sure','unknown']
   ]],
-  policy: ['Can you use unsigned apps?', 'AFK Clicker has no verified publisher on Windows. A matching ZIP checksum only confirms the bytes.',[
+  policy: ['Can you use unsigned apps?', 'The Windows ZIP has no verified publisher. A matching ZIP checksum only confirms the bytes.',[
    ['Allowed, no warnings','runtime'],['Blocked or a signature is required','blocked'],['I need to check','blocked']
   ]],
   runtime: ['Is WebView2 available?', 'The Microsoft Edge WebView2 Runtime displays the app. Having the Edge browser or a loader DLL alone doesn’t confirm the runtime.',[
@@ -16,7 +16,7 @@
   ]],
   other: ['Wait for a matching build','Preview 2 targets Windows 11 or Windows 10 22H2 with a 64-bit OS and x64 processor. There is no dedicated Arm64 or 32-bit package. Leave this ZIP unopened.'],
   unknown: ['Check both lines on your PC','In Settings → System → About, read the version under Windows specifications and the OS and processor under System type. If either is unclear, pause here and ask the device owner.'],
-  blocked: ['Leave the app closed','Keep Windows protections on. Don’t run as administrator or dismiss a warning to proceed. Ask your administrator about device policy or wait for a signed release.'],
+  blocked: ['Leave the app closed','Keep Windows protections on. Don’t run as administrator or dismiss a warning to proceed. Ask your administrator which apps your device policy allows.'],
   missing: ['Check with Microsoft first','Confirm the Microsoft Edge WebView2 Runtime with your administrator. If it’s missing and installation is allowed, use Microsoft’s WebView2 Runtime download. Look for the Runtime section. Come back once confirmed.'],
   retry: ['The loader is still missing','The EXE needs WebView2Loader.dll beside it. The runtime is a separate requirement. Don’t open a lone EXE. Use Extract All on a matching Windows ZIP. Never download an individual DLL. Stop if blocked or files are still missing.'],
   ready: ['Sample folder solved','Extract All keeps the loader beside the EXE. Verify your real ZIP separately. If files are still missing, the check fails or Windows warns you, stop.']
@@ -49,6 +49,7 @@
   el('fast').textContent=history.length&&!ready?'Setup ↑':'Download ↓'
   el('fast').href=history.length&&!ready?'#setup':'#package'
   el('offer').hidden=history.length>0&&!ready
+  if(el('store'))el('store').hidden=el('offer').hidden
   el('hold').hidden=!el('offer').hidden
   const panel=el('panel')
   panel.innerHTML='<h2 tabindex="-1" id="question">'+title+'</h2><p>'+desc+'</p>'
@@ -67,7 +68,7 @@
   })
   document.body.classList.toggle('has-plan',end)
   if(end){
-   const paper='<div class="paper"><p>AFK Clicker · Windows preview 2 · Unsigned, no verified publisher. Client testing pending.</p><p>Your setup answers · '+history.filter(([k])=>k!=='folder').map(([k,label])=>label).join(' • ')+'</p><p>Setup guide · https://afkclicker.com/windows/#setup</p></div>'
+   const paper='<div class="paper"><p>AFK Clicker · Windows ZIP preview 2 · Unsigned, no verified publisher. Client testing pending.</p><p>Your setup answers · '+history.filter(([k])=>k!=='folder').map(([k,label])=>label).join(' • ')+'</p><p>Setup guide · https://afkclicker.com/windows/#setup</p></div>'
    panel.insertAdjacentHTML('afterbegin',paper)
    if(ready)panel.insertAdjacentHTML('beforeend','<div class="paper"><p>Only if allowed, get the x64 ZIP at https://afkclicker.com/windows/ and compare it at https://afkclicker.com/trust/#zip. If it matches the Windows preview, use Extract All. Keep the four files together. Open AFKClicker.exe as a standard user only if allowed. Leave protections on.</p><p>Choose Practice run for three simulated actions. Confirm the emergency stop in Settings (default Ctrl + Shift + Alt + X). For an optional real test reset Clicks at https://afkclicker.com/windows/#counter. Choose Current cursor, Left, Single, 1 second, Countdown 3 seconds and After actions 3. Start and point at Clicks before the countdown ends. Expect 3. If it goes over, stop immediately. Recheck limits and target before retrying.</p></div>')
    if(current==='missing')panel.insertAdjacentHTML('beforeend','<p class="paper">https://developer.microsoft.com/en-us/microsoft-edge/webview2/</p>')
