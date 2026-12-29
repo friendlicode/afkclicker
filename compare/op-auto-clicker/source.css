@@ -1,0 +1,86 @@
+html{scroll-behavior:auto}
+[hidden],#sheet,.jump{display:none!important}
+main>.crumb{width:100%}
+header h1{font-size:clamp(43px,5vw,70px);margin:16px 0}
+header p{font-size:clamp(17px,1.44vw,20px);max-width:850px;line-height:1.45}
+header .by{font-size:15px;margin:12px 0 25px}
+#check,.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#check{padding:16px;border-radius:26px;background:#f2efff}
+#check>div{border-radius:18px;padding:clamp(20px,2vw,32px);min-width:0}
+.picker{background:white}
+#check h2{font-size:clamp(26px,2.3vw,34px);margin:0}
+.line,#mode,.actions,.examples{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#check p{font-size:16px;line-height:1.45;margin-top:9px}
+#check button,#check select,#check a,.examples button{font:600 16px/1.35 -apple-system,BlinkMacSystemFont,Arial,sans-serif;padding:10px 12px;min-height:46px;border-radius:11px}
+#check button,.examples button{color:#5431c4}
+#mode{background:#f2efff;padding:5px;border-radius:14px;gap:3px;margin:16px 0}
+#mode button{flex:1}
+#mode button[aria-pressed=true]{background:#6540df;color:white}
+#check label{display:block;margin:12px 0 0;font-size:15px;font-weight:600}
+#check select{display:block;cursor:pointer;width:100%;border:1px solid #8e879f;color:#262034;background:white;margin:3px 0}
+#decision{background:#271f47;color:white;scroll-margin-top:12px}
+.kicker{font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+#progress{font-size:15px;color:#dfd6ff}
+#report{margin:22px 0 16px}
+#decision p,#decision a{color:#eeeaff}
+#verdict{color:#ffe2aa}
+[data-level="0"] #verdict{color:#b2f7dc}
+[data-level="2"] #verdict{color:#ffbcb9}
+#evidence{background:#3a305b;border-radius:13px;padding:10px 18px;list-style:none;font-size:15px;margin-bottom:14px}
+#evidence li{padding:9px 0;line-height:1.4;overflow-wrap:anywhere}
+#evidence li+li{border-top:1px solid #61557f}
+#check #limit{font-size:15px}
+.actions{justify-content:flex-start;flex-wrap:wrap;gap:6px;margin-top:18px}
+#check #paper{background:white}
+.examples{justify-content:flex-start;flex-wrap:wrap;margin:12px 0 0 12px;font-size:15px}
+.examples button{background:#f2efff}
+.examples button:disabled{opacity:.6;cursor:default}
+button:hover:not(:disabled){text-decoration:underline;text-underline-offset:4px}
+:focus-visible{outline:3px solid #6235dc;outline-offset:3px}
+#decision :focus-visible{outline-color:#acebde}
+#sources,#compare{max-width:840px;margin:62px auto;overflow-wrap:anywhere}
+#sources h2,#compare h2{font-size:clamp(31px,3.2vw,42px);margin:44px 0 18px}
+.cards{margin:20px 0}
+.cards article{padding:22px;background:#f6f4ff;border-radius:16px;min-width:0}
+.cards h3{margin-top:0}
+.cards article>a{display:block;font-weight:650;margin:10px 0}
+code{font-size:16px;color:#352859}
+@media(max-width:940px){
+ #check,.cards{grid-template-columns:1fr}
+ #check{max-width:590px;margin:auto}
+ #check .jump{display:flex!important;align-items:center;padding-left:0;margin-top:9px}
+ .examples{justify-content:center;margin-left:0}
+}
+@media(max-width:520px){
+ #check{margin:0 -9px;padding:7px;gap:8px;border-radius:20px}
+ #check>div{padding:17px 13px}
+ #check button,#check a,#check select,.examples button{padding:8px 5px}
+ #check #paper{padding:8px 11px}
+ #check h2{font-size:25px}
+ #check .line{gap:4px}
+ #check #progress,.kicker{font-size:13px}
+ #evidence{padding:4px 12px}
+ .examples{gap:6px}
+ .examples strong{flex-basis:100%;text-align:center}
+ #report{margin-top:16px}
+}
+@media print{
+ nav,footer,.skip,#check,#examples{display:none!important}
+ .printCheck main>:not(#sheet){display:none!important}
+ .printCheck #sheet{display:block!important}
+ #sheet h2{font-size:24px}
+ #sheet p{font-size:15px;line-height:1.4;margin-top:9px;color:black}
+}
+#check #tip{font-size:15px;overflow-wrap:anywhere}
+.tools{display:flex}
+#check button:disabled{opacity:.6;cursor:default}
+dialog{margin:auto;padding:clamp(18px,4vw,34px);color:#251e3d;max-width:min(490px,92%);border:0;border-radius:20px;overflow-wrap:anywhere}
+dialog::backdrop{background:#201942ad}
+dialog h2{margin:12px 0;font-size:30px}
+dialog p{font-size:16px;margin:10px 0;line-height:1.45}
+dialog .kicker{color:#5632c4}
+#return{background:#5933c6;color:white;padding:14px;border-radius:12px;margin-top:12px;font-size:16px}
+#alert{font-weight:bold;color:#8b2931}
+@media(max-width:370px){#check .picker h2{font-size:22px}#check .tools button{font-size:15px}}
+@media print{dialog,dialog::backdrop{display:none!important}}
+#switch{display:inline-flex;align-items:center;margin-top:8px}#check #switch{padding-left:0}#check .jump[hidden]{display:none!important}
