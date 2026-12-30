@@ -75,3 +75,40 @@ function alignTest(){
 }
 window.addEventListener('load',()=>requestAnimationFrame(alignTest))
 window.addEventListener('hashchange',alignTest)
+
+// Only canonical production pages. Test tools, missing URLs and previews stay local.
+;(() => {
+ const canonical = document.querySelector('link[rel="canonical"]')?.href
+ if (location.origin !== 'https://afkclicker.com' || !canonical ||
+     !canonical.startsWith(location.origin + '/') ||
+     navigator.globalPrivacyControl || navigator.doNotTrack === '1') return
+ // Insights also reads document.referrer. Skip detailed external referrers.
+ if (document.referrer) {
+  const ref = new URL(document.referrer)
+  if (ref.origin !== location.origin && (ref.pathname !== '/' || ref.search || ref.hash)) return
+ }
+
+ window.va = window.va || function (...args) { (window.vaq = window.vaq || []).push(args) }
+ window.va('beforeSend', event => ({ ...event, url: canonical }))
+ const script = document.createElement('script')
+ script.src = '/_vercel/insights/script.js'
+ script.async = true
+ document.head.append(script)
+
+ function trackLink(event) {
+  if (event.defaultPrevented || event.button !== (event.type === 'auxclick' ? 1 : 0)) return
+  const link = event.target.closest?.('a[href]')
+  if (!link || link.protocol !== 'https:') return
+  const { hostname, pathname } = link
+  if (hostname === 'github.com') {
+   const zip = pathname.match(/^\/friendlicode\/taplark\/releases\/download\/[^/]+\/AFK-Clicker-(macOS|Windows)-[\w.-]+\.zip$/i)
+   if (zip) window.va('event', { name: 'Download Click', data: { platform: zip[1] } })
+  } else if (hostname === 'apps.microsoft.com' && /^\/(?:[\w-]+\/)?detail\/9NF32S7VC3TH\/?$/i.test(pathname)) {
+   window.va('event', { name: 'Store Click', data: { platform: 'Windows', store: 'Microsoft Store' } })
+  } else if (hostname === 'apps.apple.com' && /\/id6851342949\/?$/.test(pathname)) {
+   window.va('event', { name: 'Store Click', data: { platform: 'macOS', store: 'Mac App Store' } })
+  }
+ }
+ document.addEventListener('click', trackLink)
+ document.addEventListener('auxclick', trackLink)
+})()
