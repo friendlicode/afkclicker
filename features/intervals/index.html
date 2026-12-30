@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Auto Clicker with Random Intervals for Mac and Windows · AFK Clicker</title><meta name="description" content="Compare fixed and random click intervals, fit a time budget and print a setup plan for AFK Clicker on Windows or Mac. No installation needed to try the planner."><link rel="canonical" href="https://afkclicker.com/features/intervals/"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"name": "Auto Clicker with Random Intervals for Mac and Windows \u00b7 AFK Clicker", "url": "https://afkclicker.com/features/intervals/", "description": "Compare fixed and random click intervals, fit a time budget and print a setup plan for AFK Clicker on Windows or Mac. No installation needed to try the planner.", "@type": "WebPage"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "AFK Clicker", "item": "https://afkclicker.com/"}, {"@type": "ListItem", "position": 2, "name": "Interval planner", "item": "https://afkclicker.com/features/intervals/"}]}]}</script>
+<link rel="stylesheet" href="/style.css"><link rel="icon" href="/favicon.svg"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="Auto Clicker with Random Intervals for Mac and Windows · AFK Clicker"><meta property="og:description" content="Compare fixed and random click intervals, fit a time budget and print a setup plan for AFK Clicker on Windows or Mac. No installation needed to try the planner.">
+<meta property="og:image" content="https://afkclicker.com/share.png"><meta property="og:image:alt" content="AFK Clicker with Auto Click settings on Mac"><meta property="og:type" content="website"><meta property="og:site_name" content="AFK Clicker"><meta property="og:url" content="https://afkclicker.com/features/intervals/"><meta name="twitter:card" content="summary_large_image">
+<script defer src="/site.js"></script><link rel="stylesheet" href="/features/intervals/interval.css"><script defer src="/features/intervals/interval.js"></script></head><body>
+<a class="skip" href="#main">Skip to content</a><nav class="wrap"><a class="brand" href="/"><img src="/favicon.svg" alt="" width="34" height="34">AFK Clicker</a><div><a href="/mac/">Mac</a><a href="/windows/">Windows</a><a href="/trust/">Trust</a><a class="get" href="#example">Plan ↓</a></div></nav>
+<main class="wrap" id="main">
+<div class="crumb"><a href="/">AFK Clicker</a> / Interval planner</div>
+<header><h1>Auto clicker with <em>random intervals</em></h1>
+<p>AFK Clicker for <a href="#setup">Mac and Windows</a> picks a new wait within your range after each click. Compare it with a fixed pace here without sending clicks.</p></header>
+<section id="planner" hidden aria-label="Interval planner">
+<form id="inputs" tabindex="-1" novalidate>
+<div class="line"><h2>Set the pace</h2><button type="button" id="clear">Reset</button></div>
+<p>Single clicks · 0.05–60 seconds per gap</p>
+<div id="grid">
+<label>Minimum (s)<input id="low" aria-describedby="error" inputmode="decimal" value="1" maxlength="8"></label>
+<label>Maximum (s)<input id="high" aria-describedby="error" inputmode="decimal" value="3" maxlength="8"></label>
+<label>Fixed gap (s)<input id="fixed" aria-describedby="error" inputmode="decimal" value="2" maxlength="8"></label>
+<label>Clicks (2–12)<input id="count" aria-describedby="error" inputmode="numeric" value="5" maxlength="4"></label>
+</div>
+<div class="budget"><label>Time budget (s)<input id="budget" aria-describedby="error" inputmode="decimal" value="10" maxlength="9"></label><button type="button" id="fit">Fit maximum</button></div>
+<p>Fit divides the budget by the number of waits and rounds down to whole milliseconds, up to 60 seconds. Countdown and system delays are extra.</p>
+<p id="error" role="alert"></p>
+<div class="row"><button class="primary" id="apply">Compare times</button><button type="button" id="undo" disabled>Undo</button></div>
+</form>
+<div id="pending" hidden><h2>Compare your edits</h2><p>Choose Compare times to update the chart, or Undo to restore your previous plan.</p></div>
+<div id="result" tabindex="-1">
+<div class="line"><span class="tag">Last click · Random</span><span id="gaps"></span></div>
+<h2 id="range"></h2>
+<p id="fitNote" role="status"></p>
+<div id="graph">
+<div class="line"><strong>Random sample</strong><b id="sampleEnd"></b></div><div class="track" id="dots" aria-hidden="true"></div>
+<div class="line"><strong>Fixed pace</strong><b id="fixedEnd"></b></div><div class="track" id="ticks" aria-hidden="true"></div>
+<div class="line scale"><span>0 s · First click</span><span id="scale"></span></div>
+</div>
+<p id="collision" hidden>Some marks overlap. See each click time in the table below.</p><p id="summary" role="status" aria-atomic="true"></p>
+<div class="row"><button id="again">New sample</button><a href="#setup" id="go">Use this plan ↓</a></div>
+<details id="steps"><summary>See each click time</summary><table><caption>Planned times in seconds</caption><thead><tr><th>Click</th><th>Gap</th><th>Sample</th><th>Fixed</th></tr></thead><tbody id="times"></tbody></table></details>
+<a class="back" href="#inputs">Edit values ↑</a>
+</div>
+</section>
+<noscript><p>The calculator needs JavaScript. Use the worked example below to plan on paper.</p></noscript>
+<section class="guide" id="setup" tabindex="-1">
+<div id="plan" hidden><div class="line"><h2>Your settings</h2><button id="paper">Print plan</button></div><p id="settings"></p><p id="bounds"></p><p id="sampleList"></p></div>
+<h2>Try it in AFK Clicker</h2>
+<div class="cards"><article><h3>Windows x64</h3><p>Free Microsoft Store version or a separate ZIP with an unsigned executable.</p><a href="/windows/" target="_blank" rel="noopener">Check Windows setup ↗</a></article>
+<article><h3>macOS 13 or later</h3><p>Signed and notarized preview for Intel and Apple silicon. Real clicks require Accessibility permission.</p><a href="/mac/" target="_blank" rel="noopener">Check Mac setup ↗</a></article></div>
+<p>Setup opens in a new tab. <a href="/trust/#zip" target="_blank" rel="noopener">Verify a direct ZIP ↗</a> before opening it.</p>
+<p class="addresses">Windows · afkclicker.com/windows/<br>Mac · afkclicker.com/mac/<br>ZIP check · afkclicker.com/trust/#zip<br>Counter · afkclicker.com/#counter</p>
+<ol><li>Open your system’s setup guide. Check permission to automate the task. Stop at a warning or policy block.</li>
+<li>In Auto Click choose left button and Single. Select Random and enter Minimum and Maximum, or Fixed and enter the fixed gap instead. Set Stop to After actions and enter the click count.</li>
+<li>Practice run starts immediately and simulates three actions without sending clicks. It uses your intervals and overrides the action count. Check your emergency stop shortcut in Settings.</li>
+<li>For a separate test, reset the <a href="/#counter" target="_blank" rel="noopener">click counter ↗</a>. Choose Current cursor, Fixed at 1 second, left Single, a 3-second countdown and After actions → 3. Start, then point at the counter and keep still. Expect three clicks. Restore your plan only for a permitted task.</li></ol>
+</section>
+<section class="guide" id="example"><h2>Why five clicks need four waits</h2>
+<p>The first click starts at zero. With a 1–3 second range, the fifth starts between 4 and 12 seconds on paper. Four fixed 2-second gaps put it at 8 seconds. To fit 10 seconds, divide by four and set the maximum to 2.5 seconds.</p>
+<p>Choose Fixed for a predictable pace. Random draws a new whole number of milliseconds between your limits, including the endpoints. No interval can guarantee exact timing. Your computer can run late and an app can ignore clicks.</p>
+<p>The planner models up to 12 single clicks and 60 seconds per gap. The desktop app allows longer intervals. Double and triple groups count as one action each and need at least 100 and 150 milliseconds respectively. For different positions or a specific order, try the <a href="/features/multiple-points/">two-point simulator</a>.</p></section>
+</main>
+<footer class="wrap"><span>© 2026 AFK Clicker</span><a href="/mac/">Mac</a><a href="/windows/">Windows</a><a href="/trust/">Trust</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy</a><a href="https://github.com/friendlicode/taplark/releases">Releases</a></footer></body></html>
