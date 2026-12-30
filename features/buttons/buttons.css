@@ -1,0 +1,34 @@
+.rc-intro{display:grid;grid-template-columns:1fr 45%;align-items:center;gap:6%;padding:38px 0 76px}
+.rc-copy h1{font-size:clamp(54px,6.5vw,89px);line-height:1;letter-spacing:-.057em;margin:19px 0 21px}
+.rc-copy .lead{font-size:clamp(18px,1.55vw,21px);line-height:1.48;max-width:48ch}
+.menu-note{border-left:3px solid #b6a5fb;padding-left:15px;margin-top:21px;line-height:1.5;font-size:16px;max-width:49ch}
+.rc-intro strong,.rc-guide strong,.rc-more strong{color:#252230;font-weight:600}
+.platforms{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:30px 0 15px;scroll-margin-top:28px}
+.platforms p{font-size:14px;line-height:1.5;margin-top:11px}
+.pick{display:flex;align-items:center;justify-content:center;background:#6540df;color:#fff;text-decoration:none;padding:14px 10px;gap:9px;border-radius:12px;font-weight:600;font-size:16px;line-height:1.45;min-height:54px}
+.pick svg{width:19px;height:19px;flex-shrink:0}
+.pick:hover{background:#4d2fbc}
+.setup-links{font-size:15px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.setup-links a{padding:6px 0}
+.rc-shot{position:relative;isolation:isolate;overflow:hidden;margin:0;background:linear-gradient(142deg,#f3f1ff,#e5ddff 76%,#efebff);border-radius:28px;padding:33px 0 19px}
+.rc-shot .rings{background:repeating-radial-gradient(circle at 58% 39%,transparent 0,transparent 43px,#7251e32b 44px,transparent 45px)}
+.rc-shot img{display:block;margin:auto;width:min(81%,344px);height:auto;border-radius:14px;box-shadow:0 18px 38px -12px #38257144,0 2px 6px #31197021}
+.rc-shot figcaption{margin-top:19px;text-align:center;font-size:14px;color:#51437c;font-weight:550}
+.rc-guide,.rc-more{border-top:1px solid var(--border);padding:70px 0}
+.rc-guide{display:grid;grid-template-columns:36% 1fr;gap:9%}
+.rc-guide h2,.rc-more h2{font-size:clamp(36px,3.8vw,51px);margin:14px 0 20px}
+.rc-guide ol{list-style:none;margin:0;padding:0;counter-reset:step}
+.rc-guide li{position:relative;padding-left:58px;counter-increment:step}
+.rc-guide li:before{content:counter(step);position:absolute;top:0;left:0;display:grid;place-items:center;width:38px;height:38px;background:#f1edff;color:#5531cd;border-radius:50%;font-weight:650}
+.rc-guide li+li{margin-top:31px}
+.rc-guide h3,.rc-more h3{margin:0 0 8px}
+.rc-more>div{display:grid;grid-template-columns:repeat(3,1fr);gap:38px;margin:36px 0}
+.rc-back{display:inline-block;font-weight:600;padding:10px 0}
+body a:focus-visible{outline:3px solid #322080;outline-offset:3px}
+@media(max-width:1030px){.rc-intro{gap:4%;grid-template-columns:1fr 43%}.pick{font-size:15px;gap:6px}.platforms{gap:9px}.platforms p{font-size:13px}.rc-shot figcaption{font-size:13px}.rc-more>div{gap:20px}}
+@media(max-width:850px){.rc-intro,.rc-guide,.rc-more>div{display:grid;grid-template-columns:1fr;gap:32px}.rc-intro{padding:36px 0 42px}.rc-intro,.rc-guide,.rc-more{max-width:580px}.rc-copy h1{font-size:clamp(44px,12vw,72px)}.rc-copy h1 br,.rc-guide h2 br{display:none}.rc-copy h1 em:after{content:" "}.rc-guide,.rc-more{padding:42px 0}.rc-guide li{padding-left:43px}.rc-guide li:before{width:31px;height:31px;font-size:15px}.rc-more>div{margin:25px 0}.rc-guide h3,.rc-more h3{font-size:21px}}
+@media(max-width:510px){.platforms{grid-template-columns:1fr;gap:17px;margin:22px 0 8px}.platforms p{text-align:center;margin-top:7px;font-size:14px}.platforms br{display:block}.pick{font-size:16px;min-height:51px}.setup-links{font-size:14px;gap:7px;justify-content:center}.rc-intro{padding-top:27px}.rc-intro .eyebrow{font-size:12px}.rc-copy h1{margin:14px 0 16px}.rc-shot{padding:23px 0 14px}.rc-shot img{width:91%}.rc-shot figcaption{font-size:12px;margin-top:14px}.menu-note{font-size:15px;margin-top:15px}.rc-copy .lead{font-size:18px}}
+
+.rc-mobile{display:none}
+@media(max-width:710px){.rc-mobile{display:block;text-align:center;font-size:14px;overflow-wrap:anywhere}.rc-mobile+.setup-links{margin-top:5px}}
+@media(max-width:360px){.rc-intro{padding-top:18px}.rc-copy h1{font-size:41px;margin:9px 0 12px}.rc-copy .lead{font-size:17px;line-height:1.4}.menu-note{margin-top:12px}.platforms{gap:12px;margin-top:16px}.setup-links{font-size:13px;gap:6px}}
